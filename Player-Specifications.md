@@ -1,5 +1,7 @@
 # Helicopter view
 
+(cf [[Player-Design]])
+
 The media player has the following functionality:
 
    - can play a given video
