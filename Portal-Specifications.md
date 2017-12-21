@@ -1,6 +1,6 @@
 # Functionality
 
-The paratii website serves these purposes:
+The paratii Portal serves these purposes:
 
  * discovery of content
  * user account management
