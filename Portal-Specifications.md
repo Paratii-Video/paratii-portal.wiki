@@ -25,7 +25,7 @@ First iteration focusing on https://github.com/Paratii-Video/paratii-usecases/is
 ### Functionality of first iteration:
 
  * **screen 1: upload your video**
-
+  * `/uploader/upload-file`
   * a simple drag-n-drop field for uploading yr vids (i.e. what is now on player.paratii.video/upload)
 
 On the backend side, this will create a unique videoId, then call  `paratii.core.uploadVideo(videoId, ...)`, which start an async process (which may end half an hour later). 
@@ -35,7 +35,7 @@ On the backend side, this will create a unique videoId, then call  `paratii.core
       - give URL of video
    * rip from Vimeo
 
-* `/uploader/upload-file`
+
 
  * **screen 2: edit data**
 
