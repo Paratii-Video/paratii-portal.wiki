@@ -1,10 +1,10 @@
 ## Uploader
 
-### Use cases
+* Protocol specifications here: https://github.com/Paratii-Video/wiki/wiki/Protocol-Description:-Upload-Video
 
-some use cases are here: https://github.com/Paratii-Video/paratii-usecases/labels/upload%20tool
+* some use cases are here: https://github.com/Paratii-Video/paratii-usecases/labels/upload%20tool
 
-First iteration focusing on https://github.com/Paratii-Video/paratii-usecases/issues/1 and https://github.com/Paratii-Video/paratii-usecases/issues/5 - upload a single video from your device, and edit some basic data.
+* First iteration focusing on https://github.com/Paratii-Video/paratii-usecases/issues/1 and https://github.com/Paratii-Video/paratii-usecases/issues/5 - upload a single video from your device, and edit some basic data.
 
 ### Functionality of first iteration:
 
