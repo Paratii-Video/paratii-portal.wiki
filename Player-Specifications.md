@@ -1,4 +1,4 @@
-# Helicopter view
+# The embeddable Player:
 
 (cf [[Player-Design]])
 
