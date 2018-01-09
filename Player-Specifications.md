@@ -1,6 +1,6 @@
 # The embeddable Player:
 
-(cf [[Player-Design]])
+(the graphical design is here: https://github.com/Paratii-Video/paratii-mediaplayer/issues/13)
 
 The media player has the following functionality:
 
