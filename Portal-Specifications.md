@@ -8,7 +8,7 @@
 * In a first iteration [[https://github.com/Paratii-Video/wiki/wiki/Roadmap:-January-2018]] we will focus on upload and embedding the player
 * We do not know, in this stage, exactly all functinoality and flows of the portal. The design should therefore be a bit generic and flexible.
 * The Design of the UX should specify 
-  * General make-up of the page (perhaps follow youtube's model: a fixed bar on top with a search box, a link to profile info, a link to upload page; a side bar on the left (for wide screens) with a list of playlist and discovery links)
+  * General make-up of the page (*perhaps follow youtube's model: a fixed bar on top with a search box, a link to profile info, a link to upload page; a side bar on the left (for wide screens) with a list of playlist and discovery links*)
   * Specifications of color schema, fonts, widgets
   * Design of  upload page (similar to https://www.youtube.com/upload)
   * Design of a profile page
