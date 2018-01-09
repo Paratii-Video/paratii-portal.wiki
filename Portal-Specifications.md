@@ -67,12 +67,7 @@ The landing page is a basic discovery page.
 
 ## Upload Page
 
-[still to be written]
-
-  - The upload page shows an area where you can drag your video files
-  - 
-
-## Player page
+The upload pages are documented here [[Portal-Specs:-Upload-Tool]]
 
 
 
