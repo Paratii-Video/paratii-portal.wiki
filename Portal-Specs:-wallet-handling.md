@@ -56,7 +56,7 @@ The user has created an account on device A, now visits paratii on device B.
 
 If more than a single user want to use the same device, we must have a mechanism to save different wallets in localstore and access them.
 
-**I propose to leave this case out of consideration for now, as it considerably complicates matters**
+**this case considerably complicates matters, both UX as well as storage - I'd leave it in the backlog for now**
 
 * User arrives on new device which already as a non-anonymous keystore
 * User is prompted for the password but *also get the choice to create a new account*; user chooses the latter
