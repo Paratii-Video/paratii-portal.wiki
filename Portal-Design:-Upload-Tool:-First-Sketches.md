@@ -1,3 +1,5 @@
+**[more recet designs and discussion here]**
+
 [migrated here from https://github.com/Paratii-Video/paratii-player/issues/371]
 
 Hey guys,
