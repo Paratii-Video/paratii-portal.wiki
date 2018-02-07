@@ -52,6 +52,10 @@ The user has created an account on device A, now visits paratii on device B.
 * She can now choose a password (which is local for device B, and can be different from that of device A)
 * Serialized wallet and mnemonic are saved as before
 
+# "Log out"
+
+There is no real "log out" action, but we may add the possibility to lock the wallet. "Locking the wallet" means: removing the decrypted wallet from the state - we'd only have the serialized encrypted wallet in localstorage. Note that the application is basically unusable without having a wallet.  The user can unlock the wallet by inserting the (local storage) password, or, alternatively, regenerate it  with the 12-word seed.
+
 # "Multiple users on the same device"
 
 If more than a single user want to use the same device, we must have a mechanism to save different wallets in localstore and access them.
