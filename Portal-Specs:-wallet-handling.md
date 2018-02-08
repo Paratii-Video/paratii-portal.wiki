@@ -6,7 +6,7 @@ This is the default modality on a first visit on a new device
 
 * User arrives on app with no keystore in localStorage (no items of the form `localStorage.getItem('keystore-*')`  are found in localStorage)
 * A new address is generated for the user (on the basis of a new mnemonic)
-* The wallet is now unloccked and ready for sigining transactions (accessible as `paratii.eth.wallet`)
+* The wallet is now unlocked and ready for signing transactions (accessible as `paratii.eth.wallet`)
 * The serialized wallet encrypted using a default passowrd (`password`) and saved in localStorage (using the key `keystore-anon`)
 * The mnemonic is saved in localStorage (`mnemonic-anon`) as well (so we can show it to the user if he/she wants to see it)
 
