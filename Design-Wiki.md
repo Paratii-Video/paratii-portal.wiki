@@ -16,7 +16,7 @@ https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6
 
 _Process that is going to secure the users' account and teach them how to back up it using different devices_
   
-(last update:03/26/2018)(status: Final discussions/front end dev)
+(last update:03/26/2018)**(status: Final discussions/front end dev)**
 
 
   
