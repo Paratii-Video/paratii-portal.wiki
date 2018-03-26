@@ -3,12 +3,12 @@ The objective of this wiki is to create a central place to storage all the files
 Paratii-Portal
 -
 
+here are some important design documents used to implement the digital design of Paratii
+
 - **UI KIT** _The main style book of the paratii portal. It contain all most of the colours, typefaces, card layouts, forms etc used on the portal_
 
 Adobe specs link (requires an Adobe account)
-https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6/
-
-Some particular features that may need a individual atention inside the portal
+https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6
 
 - Wallet Handling
 
