@@ -5,7 +5,8 @@ The objective of this wiki is to create a central place to store all the files r
 
 
 
-- **UI KIT** _The main style book of the Paratii portal. It contains the colors, typefaces, card layouts, forms buttons and other elements that should be used on the portal_
+## **UI KIT**
+ _The main style book of the Paratii portal. It contains the colors, typefaces, card layouts, forms buttons and other elements that should be used on the portal_
 
   Adobe specs link (requires an Adobe account)
 https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6
