@@ -1,9 +1,9 @@
-The objective of this wiki is to create a central place to storage all the files related to the design
+The objective of this wiki is to create a central place to storage all the files related to the design. _Here are some important design documents used to implement the design of the portal and the player_
+
 
 Paratii-Portal
 -
 
-here are some important design documents used to implement the digital design of Paratii
 
 - **UI KIT** _The main style book of the paratii portal. It contain all most of the colours, typefaces, card layouts, forms etc used on the portal_
 
