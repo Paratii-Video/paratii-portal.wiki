@@ -31,3 +31,10 @@ https://xd.adobe.com/view/edc954ce-f95e-4bb5-8596-7717d3a7fdb5
 
 _process of how our users are going to upload videos to the portal_
 
+(last update:03/22/2018)(status: Still on discussion)
+
+Adobe specs link (requires an Adobe account)
+https://xd.adobe.com/spec/dd5b5aa6-40f2-4905-b9a0-360627070945/
+
+Adobe prototype link
+https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855/
