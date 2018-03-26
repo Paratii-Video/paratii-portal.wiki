@@ -22,7 +22,8 @@ _Process that is going to secure the users' account and teach them how to back u
   
 Adobe specs link (requires an Adobe account)
 https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb/
-  Adobe prototype link
+
+Adobe prototype link
 https://xd.adobe.com/view/edc954ce-f95e-4bb5-8596-7717d3a7fdb5
 
 
