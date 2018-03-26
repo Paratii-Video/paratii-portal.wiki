@@ -12,7 +12,9 @@ The objective of this wiki is to create a central place to store all the files r
 https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6
 
 
-## **Wallet Handling** Process that is going to secure the users' account and teach them how to back up it using different devices. 
+## **Wallet Handling** 
+
+Process that is going to secure the users' account and teach them how to back up it using different devices. 
    
   (last update:   )(status: Final discussions/front end dev)
 
@@ -25,5 +27,7 @@ https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6
 
 
 
-## ** Upload Video** process of how our users are going to upload videos to the portal
+## ** Upload Video**
+
+ process of how our users are going to upload videos to the portal
 
