@@ -2,7 +2,7 @@ The objective of this wiki is to create a central place to store all the files r
 
 
 #  Paratii-Portal
--
+
 
 
 - **UI KIT** _The main style book of the Paratii portal. It contains the colors, typefaces, card layouts, forms buttons and other elements that should be used on the portal_
