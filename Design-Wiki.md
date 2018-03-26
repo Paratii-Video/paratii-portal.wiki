@@ -1,7 +1,7 @@
 The objective of this wiki is to create a central place to store all the files related to the design. _Here are some important design documents used to implement the visual and experience of the portal and the player_
 
 
-Paratii-Portal
+#  Paratii-Portal
 -
 
 
