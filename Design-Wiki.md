@@ -49,10 +49,7 @@ https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855/
 
 _The main style book of the Paratii player. It contains the colors, typefaces, buttons, cards and other elements that should be used on the player_
 
-Adobe specs link (requires an Adobe account)
-Adobe specs link (requires an Adobe account)
-https://xd.adobe.com/spec/dd5b5aa6-40f2-4905-b9a0-360627070945/
 
-Adobe prototype link
-https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855/
+Adobe specs link (requires an Adobe account)
+https://xd.adobe.com/spec/7f9e0d73-b3e7-43fc-bff2-c48187bef63f
 
