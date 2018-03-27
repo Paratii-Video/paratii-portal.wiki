@@ -43,6 +43,13 @@ https://xd.adobe.com/spec/dd5b5aa6-40f2-4905-b9a0-360627070945/
 Adobe prototype link
 https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855/
 
+### Profile
+
+**(Next on line)**
+
+**(status: Still on discussion)**
+
+
 # Paratii-player
 
 ### UI KIT
