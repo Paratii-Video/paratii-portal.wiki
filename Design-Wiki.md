@@ -45,9 +45,7 @@ https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855/
 
 ### Profile
 
-**(Next on line)**
-
-**(status: Still on discussion)**
+**(status: Next on line)**
 
 
 # Paratii-player
