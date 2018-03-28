@@ -16,17 +16,17 @@ https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6
 
 _Process that is going to secure the users' account and teach them how to back up it using different devices_
   
-(last update:03/26/2018)
+(last update:03/28/2018)
 
-**(status: Final discussions/front end dev)**
+**(status: front end dev)**
 
 
   
 Adobe specs link (requires an Adobe account)
-https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb/
+https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb/#screen/1760e791-17f6-45a3-92aa-d80f885136e4/flow-02
 
 Adobe prototype link
-https://xd.adobe.com/view/edc954ce-f95e-4bb5-8596-7717d3a7fdb5
+https://xd.adobe.com/view/7ad2a905-db47-4e2a-a352-8ca75b7199e7/screen/c8096ea8-c4be-4498-aa75-5e418b8b63c9/flow-02
 
 
 ### Upload Video
