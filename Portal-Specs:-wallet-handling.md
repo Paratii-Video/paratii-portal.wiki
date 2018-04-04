@@ -26,7 +26,7 @@ This happens as follows:
 
 * A new account is created on the basis of a mnemonic phrase.
 
-* The user is urged to save that phrase. We will not save it anywhere - there will be now way for the user to recover the phrase later (**<-- we can change this, and save the mnemonic encrypted with the password chosen below**)
+* The user is urged to save that phrase. We will not save it anywhere - there will be no way for the user to recover the phrase later (**<-- we can change this, and save the mnemonic encrypted with the password chosen below**)
 
 * Choose a pin, `1234`. 
 
