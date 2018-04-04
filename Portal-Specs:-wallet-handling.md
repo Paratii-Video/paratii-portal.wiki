@@ -5,32 +5,34 @@
 This is the default modality on a first visit on a new device 
 
 * User arrives on app with no keystore in localStorage (no items of the form `localStorage.getItem('keystore-*')`  are found in localStorage)
-* A new address is generated for the user (on the basis of a new mnemonic)
+* A new account is generated for the user 
 * The wallet is now unlocked and ready for signing transactions (accessible as `paratii.eth.wallet`)
-* The serialized wallet encrypted using a default passowrd (`password`) and saved in localStorage (using the key `keystore-anon`)
-* The mnemonic is saved in localStorage (`mnemonic-anon`) as well (so we can show it to the user if he/she wants to see it)
+* The serialized wallet encrypted using a default empty password (`''`) and saved in localStorage (using the key `keystore-anon`)
 
 # "Anonymous Usage"
 
-If the user takes no specific action, she will continue to use the wallet encrypted by `password`. 
+If the user takes no specific action, she will continue to use the wallet from `keystore-anon`
+ 
 * User arrives on app and finds a keystore under `localStorage.getItem('keystore-anon')`
-* App tries to unlock the account with default password `password`
+* App tries to unlock the account with default empty password
 * If the app succeeds, user continues as on first visit
-* (If the password was different, the user must have set a different password, and we go the the case below)
+
 
 # "Securing and personalizing the account"
 
-The default anonymous usage is not very secure, with mnemonic saved unencrypted, and wallet encrypted by "password". 
+Before the user starts handling real money or data associated with his account, we ask him to create a new, secure account.
 
-The user can be prompted to do the following actions, at opportune moments (that are still to be decided)
+This happens as follows:
 
-* Choose a password. After that, localStorage will be updated: `keystore-anon` will be deleted, 
-the wallet will be encrypted with the `newPassword`, and so will be the mnemoni, and saved under `keystore-{address}` and `mnemonic-{address}`
+* A new account is created on the basis of a mnemonic phrase.
 
-The user can at any time create a new profile. She must choose a password first, though, to secure her account.
-The profile information is saved on the blockchain.
+* The user is urged to save that phrase. We will not save it anywhere - there will be now way for the user to recover the phrase later (**<-- we can change this, and save the mnemonic encrypted with the password chosen below**)
 
-The user can at any time see her mnemonic. She should also be prompted to save the mnemonic when she changes the password.
+* Choose a pin, `1234`. 
+
+* The new wallet will now be saved, encrypted with the pin, in localstorage, under the key `keystore-secure`
+
+* Any funds from `keystore-anon` will be transfered to the new keystore
 
 
 
@@ -38,9 +40,9 @@ The user can at any time see her mnemonic. She should also be prompted to save t
 
 If an encrypted keystore is found on the device, the device must be of an identified user.
 
-* User logs in, app find an encrypted keystore in `localStorage.getItem('keystore-{address}')`
-* App asks user for the password (we may save a cookie with the password to make this more transparent)
-* Keysore is unlocked and can transact now
+* User logs in, app find an encrypted keystore in `localStorage.getItem('keystore-secure')`
+* App asks user for the PIN (we may save a cookie with the password to make this more transparent)
+* Keystore is unlocked and she can transact now
 
 
 # "Existing user on new device"
