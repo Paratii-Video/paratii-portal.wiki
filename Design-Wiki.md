@@ -43,11 +43,11 @@ https://xd.adobe.com/spec/dd5b5aa6-40f2-4905-b9a0-360627070945/
 Adobe prototype link
 https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855/
 
-### Upload Video
+### Video page
 
-_process of how our users are going to upload videos to the portal_
+_page that contains the videos_
 
-(last update:03/22/2018)
+(last update:04/24/2018)
 
 **(status: Still on developement)**
 
