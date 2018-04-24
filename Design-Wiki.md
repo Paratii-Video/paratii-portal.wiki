@@ -43,19 +43,34 @@ https://xd.adobe.com/spec/dd5b5aa6-40f2-4905-b9a0-360627070945/
 Adobe prototype link
 https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855/
 
-### Video page
+### Upload Video
 
-_page that contains the videos_
+_process of how our users are going to upload videos to the portal_
+
+(last update:03/22/2018)
+
+**(status: Still on discussion)**
+
+Adobe specs link (requires an Adobe account)
+https://xd.adobe.com/spec/dd5b5aa6-40f2-4905-b9a0-360627070945/
+
+Adobe prototype link
+https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855/
+
+
+### Search
+
+_search process_
 
 (last update:04/24/2018)
 
-**(status: Still on developement)**
+**(Front-end development)**
 
 Adobe specs link (requires an Adobe account)
-https://xd.adobe.com/spec/d2a78fe9-1cce-486e-9afd-4d4cbb7b6e4d
+https://xd.adobe.com/spec/6e9bbad0-7d91-41e4-bc51-a1f31ff57882
 
 Adobe prototype link
-https://xd.adobe.com/view/e78e970e-ab6c-4aea-9619-8f01ea301dca
+https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855
 
 ### Profile
 
