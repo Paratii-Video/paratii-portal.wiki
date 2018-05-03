@@ -33,7 +33,7 @@ https://xd.adobe.com/view/7ad2a905-db47-4e2a-a352-8ca75b7199e7/screen/c8096ea8-c
 
 _process of how our users are going to upload videos to the portal_
 
-(last update:03/22/2018)
+(last update:05/03/2018)
 
 **(status: Still on discussion)**
 
@@ -49,7 +49,7 @@ _page that contains a video_
 
 (last update:03/22/2018)
 
-**(status: Still designing it**
+**(status: Still on discussion)**
 
 Adobe specs link (requires an Adobe account)
 https://xd.adobe.com/spec/d2a78fe9-1cce-486e-9afd-4d4cbb7b6e4d/
