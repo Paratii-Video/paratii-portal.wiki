@@ -42,7 +42,8 @@ https://xd.adobe.com/spec/206dbdef-e53a-4c87-afba-eef0bbd59330
 Adobe prototype link
 https://xd.adobe.com/view/5bed289b-7e22-42fc-a77c-d517d9830849
 
-#### 2. Glimpse of a further iteration:
+#### 2 A glimpse of a further iteration of the
+
 
 https://user-images.githubusercontent.com/30123644/39406659-87dd539a-4b90-11e8-9664-59f1672bbdec.png
 
