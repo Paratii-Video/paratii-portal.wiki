@@ -30,7 +30,7 @@ https://xd.adobe.com/view/7ad2a905-db47-4e2a-a352-8ca75b7199e7/screen/c8096ea8-c
 
 ### Profile page [early version]
 
-_A First version of profile page_
+#### 1. A First version of profile page
 
 (last update:05/04/2018)
 
@@ -42,7 +42,7 @@ https://xd.adobe.com/spec/206dbdef-e53a-4c87-afba-eef0bbd59330
 Adobe prototype link
 https://xd.adobe.com/view/5bed289b-7e22-42fc-a77c-d517d9830849
 
-_Glimpse of a further iteration_:
+#### 2. Glimpse of a further iteration:
 
 https://user-images.githubusercontent.com/30123644/39406659-87dd539a-4b90-11e8-9664-59f1672bbdec.png
 
