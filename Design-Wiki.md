@@ -21,7 +21,7 @@ _Process that is going to secure the users' account and teach them how to back u
 **(status: front end dev)**
 
 
-Adobe specs link (requires an Adobe account)  
+
 Adobe specs link (requires an Adobe account)
 https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb/#screen/1760e791-17f6-45a3-92aa-d80f885136e4/flow-02
 
