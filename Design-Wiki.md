@@ -28,7 +28,7 @@ https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb/#screen/1760e791-
 Adobe prototype link
 https://xd.adobe.com/view/7ad2a905-db47-4e2a-a352-8ca75b7199e7/screen/c8096ea8-c4be-4498-aa75-5e418b8b63c9/flow-02
 
-### Profile page V.0.0.1
+### Profile page [early version]
 
 _A First version of profile page_
 
