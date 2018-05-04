@@ -21,12 +21,27 @@ _Process that is going to secure the users' account and teach them how to back u
 **(status: front end dev)**
 
 
-  
+Adobe specs link (requires an Adobe account)  
 Adobe specs link (requires an Adobe account)
 https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb/#screen/1760e791-17f6-45a3-92aa-d80f885136e4/flow-02
 
 Adobe prototype link
 https://xd.adobe.com/view/7ad2a905-db47-4e2a-a352-8ca75b7199e7/screen/c8096ea8-c4be-4498-aa75-5e418b8b63c9/flow-02
+
+### Profile page V.0.0.1
+
+_A First version of profile page_
+
+(last update:05/04/2018)
+
+**(status: Ready for develop)**
+
+
+Adobe specs link (requires an Adobe account)
+https://xd.adobe.com/spec/206dbdef-e53a-4c87-afba-eef0bbd59330
+
+Adobe prototype link
+https://xd.adobe.com/view/5bed289b-7e22-42fc-a77c-d517d9830849
 
 
 ### Upload Video
