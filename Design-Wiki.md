@@ -34,14 +34,21 @@ _A First version of profile page_
 
 (last update:05/04/2018)
 
-**(status: Ready for develop)**
-
+**(status: Ready for development)**
 
 Adobe specs link (requires an Adobe account)
 https://xd.adobe.com/spec/206dbdef-e53a-4c87-afba-eef0bbd59330
 
 Adobe prototype link
 https://xd.adobe.com/view/5bed289b-7e22-42fc-a77c-d517d9830849
+
+_Glimpse of a further iteration_:
+
+https://user-images.githubusercontent.com/30123644/39406659-87dd539a-4b90-11e8-9664-59f1672bbdec.png
+
+https://user-images.githubusercontent.com/30123644/39406652-4da971d6-4b90-11e8-8b61-5cef7a71adfd.png
+
+AdobeXD: https://xd.adobe.com/view/cc9f3a9d-f9d0-458d-b64c-58c76d313ba9
 
 
 ### Upload Video
