@@ -30,7 +30,7 @@ https://xd.adobe.com/view/7ad2a905-db47-4e2a-a352-8ca75b7199e7/screen/c8096ea8-c
 
 ### Profile page [early version]
 
-#### 1. A First version of profile page
+#### 1. The First version of the profile page
 
 (last update:05/04/2018)
 
@@ -39,17 +39,18 @@ https://xd.adobe.com/view/7ad2a905-db47-4e2a-a352-8ca75b7199e7/screen/c8096ea8-c
 Adobe specs link (requires an Adobe account)
 https://xd.adobe.com/spec/206dbdef-e53a-4c87-afba-eef0bbd59330
 
-Adobe prototype link
+
 https://xd.adobe.com/view/5bed289b-7e22-42fc-a77c-d517d9830849
 
 #### 2 A glimpse of a further iteration of the
 
 
-https://user-images.githubusercontent.com/30123644/39406659-87dd539a-4b90-11e8-9664-59f1672bbdec.png
+Adobe specs link (requires an Adobe account)
+https://xd.adobe.com/spec/ef62c6a3-7448-4578-917d-debcefe510bb
 
-https://user-images.githubusercontent.com/30123644/39406652-4da971d6-4b90-11e8-8b61-5cef7a71adfd.png
+Adobe prototype link
+https://xd.adobe.com/view/cc9f3a9d-f9d0-458d-b64c-58c76d313ba9
 
-AdobeXD: https://xd.adobe.com/view/cc9f3a9d-f9d0-458d-b64c-58c76d313ba9
 
 
 ### Upload Video
