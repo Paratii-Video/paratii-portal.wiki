@@ -46,7 +46,7 @@ https://xd.adobe.com/view/5bed289b-7e22-42fc-a77c-d517d9830849
 
 
 Adobe specs link (requires an Adobe account)
-https://xd.adobe.com/spec/ef62c6a3-7448-4578-917d-debcefe510bb
+https://xd.adobe.com/spec/38f08784-7e68-47d4-960e-bbf6ba77f6f7
 
 Adobe prototype link
 https://xd.adobe.com/view/cc9f3a9d-f9d0-458d-b64c-58c76d313ba9
