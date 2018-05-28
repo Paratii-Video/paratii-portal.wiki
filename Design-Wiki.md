@@ -46,10 +46,10 @@ https://xd.adobe.com/view/5bed289b-7e22-42fc-a77c-d517d9830849
 
 
 Adobe specs link (requires an Adobe account)
-https://xd.adobe.com/spec/38f08784-7e68-47d4-960e-bbf6ba77f6f7
+https://xd.adobe.com/spec/7d79aa02-679d-4de9-a273-b1812f0cd776
 
 Adobe prototype link
-https://xd.adobe.com/view/cc9f3a9d-f9d0-458d-b64c-58c76d313ba9
+https://xd.adobe.com/view/bbd9ff3d-14ec-4933-95ae-2c503eedbcf7
 
 
 
