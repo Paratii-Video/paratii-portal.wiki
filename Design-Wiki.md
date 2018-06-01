@@ -76,10 +76,10 @@ _page that contains a video_
 **(status: Still on discussion)**
 
 Adobe specs link (requires an Adobe account)
-https://xd.adobe.com/spec/d2a78fe9-1cce-486e-9afd-4d4cbb7b6e4d/
+https://xd.adobe.com/spec/ea299afb-09d8-44d6-af41-fe86309e4424
 
 Adobe prototype link
-https://xd.adobe.com/view/e78e970e-ab6c-4aea-9619-8f01ea301dca
+https://xd.adobe.com/view/0e6fd094-9680-4f4d-b43f-8a1e9875fd06
 
 
 ### Search
