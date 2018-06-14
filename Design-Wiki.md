@@ -65,8 +65,7 @@ Adobe specs link (requires an Adobe account)
 https://xd.adobe.com/spec/dd5b5aa6-40f2-4905-b9a0-360627070945
 
 Adobe prototype link
-https://xd.adobe.com/view/ac964a03-32b8-40ed-a868-4a849aecd855
-
+https://xd.adobe.com/view/8754f846-e4ea-4170-803b-9b5b8b4b872f
 ### Video Page
 
 _page that contains a video_
