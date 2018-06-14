@@ -101,8 +101,7 @@ Adobe spces link (requires Adobe account)
 https://xd.adobe.com/spec/6b7e78bb-2533-4257-8ee7-06a22d87d7aa
 
 Adobe prototype link
-https://xd.adobe.com/spec/6b7e78bb-2533-4257-8ee7-06a22d87d7aa
-
+https://xd.adobe.com/view/a73720ec-b992-43d4-b949-d7be75379fda
 
 
 
