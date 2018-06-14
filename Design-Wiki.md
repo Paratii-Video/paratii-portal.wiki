@@ -12,7 +12,7 @@ _The main style book of the Paratii portal. It contains the colors, typefaces, c
 https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6
 
 
-### Wallet Handling 
+### loggin
 
 _Process that is going to secure the users' account and teach them how to back up it using different devices_
   
@@ -23,10 +23,10 @@ _Process that is going to secure the users' account and teach them how to back u
 
 
 Adobe specs link (requires an Adobe account)
-https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb/#screen/1760e791-17f6-45a3-92aa-d80f885136e4/flow-02
+https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb
 
 Adobe prototype link
-https://xd.adobe.com/view/7ad2a905-db47-4e2a-a352-8ca75b7199e7/screen/c8096ea8-c4be-4498-aa75-5e418b8b63c9/flow-02
+https://xd.adobe.com/view/e729d58b-fc97-4c6a-9ab0-93a09c0e20b3
 
 ### Profile page [early version]
 
