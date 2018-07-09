@@ -28,6 +28,11 @@ https://xd.adobe.com/spec/94aaada0-b675-4b5e-bce4-da9bdca8f6cb
 Adobe prototype link
 https://xd.adobe.com/view/e729d58b-fc97-4c6a-9ab0-93a09c0e20b3
 
+### My vids 
+
+Prototype https://xd.adobe.com/view/2f69ed6b-d99d-4c99-bc2a-aa226993dd48
+Specs https://xd.adobe.com/spec/b4f2b977-eae6-437c-b42e-f9b32de3ca1b
+
 ### Profile page [early version]
 
 #### 1. The First version of the profile page
