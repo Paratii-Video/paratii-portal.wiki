@@ -4,6 +4,7 @@ _This is a countdown (based on the items listed below). Last update: Sun 12/AUG 
 💭 In summary: pivoting our **Portal dApp** from a generic _Youtube-y_ platform to a crypto-focused _Netflix-y_ _er_ one; announcing its **launch** on the **24/AGO**; launching the **Around The Block** series in it; experimenting a first **monetisation model** on it (leaving a door open for financial uphealing); making sure our **documentation** is shiny; products are **working fine**; and **halt existence** as a venture-backed team.
 
 - ❓ **Is this know to all?** We want to make a **public announcement (post on Medium) on 21/AGO**.
+
 - ❓ **Do we never make money?** Not in the short term. We'll try out monetisation models as our rhythm allows us to, time will tell, and we may come to one that does groundbreakingly well. In that case, we may still not be able to capture the value created by it. If we manage to both create and capture value, we may come to make money, even without a token. Check the ["monetisation roadmap"](https://github.com/Paratii-Video/devops/wiki/Monetisation-Roadmap) doc. for reference.  
 
 📅 Plan is divided in 3 phases. Deadlines for completion precede each item (if met and undelivered by >3 days, item will be cut off). Most important ones highlighted. Assignees are tagged. Please remove yourself if you feel like:
