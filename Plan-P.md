@@ -48,7 +48,7 @@ _This is a countdown (based on the items listed below). Last update: Tue 14/AUG 
 - [ ] 05/08/18 - (@jrgarou implements) - Read & display info for each video properly with ParatiiJS (time, status, etc), develop list to completion.
 - [ ] 07/08/18 - (@jrgarou) - Ensure "vote on video" page is functioning!
 
-### 4 - [Player](https://github.com/Paratii-Video/paratii-mediaplayer)
+### 4 - ✅ [Player](https://github.com/Paratii-Video/paratii-mediaplayer) ✅
 - [x] 08/08/18 - (@felipether) - Cleanup [issues](https://github.com/Paratii-Video/paratii-mediaplayer) & organise [project](https://github.com/Paratii-Video/paratii-mediaplayer/projects/2)
 - [x] 08/08/18 - (@felipether) - Better [ReadMe](https://github.com/Paratii-Video/paratii-mediaplayer/blob/master/README.md) page (add image, versioning history, description)
 - [x] 14/08/18 - (jrgarou 🙏 ) - Fix 3 small issues on embedded player ([see project](https://github.com/Paratii-Video/paratii-mediaplayer/projects/2))
