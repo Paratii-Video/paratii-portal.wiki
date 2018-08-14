@@ -1,5 +1,5 @@
-## 🕒 7/49
-_This is a countdown (based on the items listed below). Last update: Sun 12/AUG 2AM BRT. Target to public announcement: **21/AGO**._
+## 🕒 9/49
+_This is a countdown (based on the items listed below). Last update: Tue 14/AUG 4PM BRT. Target to public announcement: **21/AGO**._
 
 💭 In summary: pivoting our **Portal dApp** from a generic _Youtube-y_ platform to a crypto-focused _Netflix-y_ _er_ one; announcing its **launch** on the **24/AGO**; launching the **Around The Block** series in it; experimenting a first **monetisation model** on it (leaving a door open for financial uphealing); making sure our **documentation** is shiny; products are **working fine**; and **halt existence** as a venture-backed team.
 
@@ -19,8 +19,8 @@ _This is a countdown (based on the items listed below). Last update: Sun 12/AUG 
 - [ ] 27/08/18 - (@jellegerbrandy and @felipether) - Write high-level roadmap for "curation protocolisation" (R&D!) & ecosystem growth.
 
 ### 2 - [Online](http://paratii.video/) [presence](http://medium.com/paratii) (lead: @felipether)
-- [ ] **11/08/18** - (@felipether) - Uniformise tagline / communication (goal, audience and tech).
-- [ ] **11/08/18** - (@felipether) - Also how is Paratii "constituted" (a dApp VS a protocol VS and OS R&D Lab on monetisation).
+- [x] **11/08/18** - (@felipether) - Uniformise tagline / communication (goal, audience and tech).
+- [ ] **13/08/18** - (@felipether) - Also how is Paratii "constituted", on the website (a dApp VS a protocol VS and OS R&D Lab on monetisation).
 - [ ] 21/08/18 - (@felipether) - Publish "[The end of Paratii as we know it](https://medium.com/@felipegachopereira/the-end-of-paratii-as-we-know-it-238f70bb909)" on Medium.
 - [ ] 22/08/18 - (@felipether) - Publish "[Killing a token: self-destruct & launch](https://medium.com/p/2235d5658490/edit)" on Medium.
 - [ ] 01/09/18 - (@felipether) - Publish "Elephants in the crypto-room" on Medium.
@@ -48,10 +48,10 @@ _This is a countdown (based on the items listed below). Last update: Sun 12/AUG 
 - [ ] 05/08/18 - (@jrgarou implements) - Read & display info for each video properly with ParatiiJS (time, status, etc), develop list to completion.
 - [ ] 07/08/18 - (@jrgarou) - Ensure "vote on video" page is functioning!
 
-### 4 - [Player](https://github.com/Paratii-Video/paratii-mediaplayer) (lead: no lead)
+### 4 - [Player](https://github.com/Paratii-Video/paratii-mediaplayer)
 - [x] 08/08/18 - (@felipether) - Cleanup [issues](https://github.com/Paratii-Video/paratii-mediaplayer) & organise [project](https://github.com/Paratii-Video/paratii-mediaplayer/projects/2)
 - [x] 08/08/18 - (@felipether) - Better [ReadMe](https://github.com/Paratii-Video/paratii-mediaplayer/blob/master/README.md) page (add image, versioning history, description)
-- [ ] 14/08/18 - (bent0box) - Fix 3 small issues on embedded player ([see project](https://github.com/Paratii-Video/paratii-mediaplayer/projects/2))
+- [x] 14/08/18 - (jrgarou 🙏 ) - Fix 3 small issues on embedded player ([see project](https://github.com/Paratii-Video/paratii-mediaplayer/projects/2))
 
 ### 5 - [Paratii.JS](https://github.com/Paratii-Video/paratii-js) (leads: @ya7ya and @jellegerbrandy)
 - [ ] 14/08/18 - (@ya7ya) - Cleanup [issues](https://github.com/Paratii-Video/paratii-js/issues) (<15)  
