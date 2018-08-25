@@ -1,5 +1,5 @@
 ## 🕒 18/49
-_This is a countdown (based on the items listed below). Last update: Tue 14/AUG 4PM BRT. Target to public announcement: **27/AGO**._
+_This is a countdown (based on the items listed below). Last update: Fri 24/AUG 9PM BRT. Target to public announcement: **27/AGO**._
 
 💭 In summary: pivoting our **Portal dApp** from a generic _Youtube-y_ platform to a crypto-focused _Netflix-y_ _er_ one; announcing its **launch** on the **24/AGO**; launching the **Around The Block** series in it; experimenting a first **monetisation model** on it (leaving a door open for financial uphealing); making sure our **documentation** is shiny; products are **working fine**; and **halt existence** as a venture-backed team.
 
