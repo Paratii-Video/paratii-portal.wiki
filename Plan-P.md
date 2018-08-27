@@ -1,5 +1,5 @@
-## 🕒 18/49
-_This is a countdown (based on the items listed below). Last update: Fri 24/AUG 9PM BRT. Target to public announcement: **27/AGO**._
+## 🕒 19/47
+_This is a countdown (based on the items listed below). Last update: Fri 27/AUG 10AM BRT. Target to public announcement: **27/AGO**._
 
 💭 In summary: pivoting our **Portal dApp** from a generic _Youtube-y_ platform to a crypto-focused _Netflix-y_ _er_ one; announcing its **launch** on the **24/AGO**; launching the **Around The Block** series in it; experimenting a first **monetisation model** on it (leaving a door open for financial uphealing); making sure our **documentation** is shiny; products are **working fine**; and **halt existence** as a venture-backed team.
 
@@ -15,14 +15,14 @@ _This is a countdown (based on the items listed below). Last update: Fri 24/AUG 
 ### 1 - [Wiki](https://github.com/Paratii-Video/wiki/wiki) (leads: @jellegerbrandy and @felipether)
 - [x] 12/08/18 - (@jellegerbrandy and @felipether) - Erase files out of place and/or that won't be used/put forth.
 - [x] 14/08/18 - (@jellegerbrandy and @felipether) - Write a decent, concise, not nihilist reviewed intro.
-- [ ] **17/08/18** - (@felipether) Write very simple "submission guidelines" (to be linked on "inside" of the portal)
+- [ ] **27/08/18** - (@felipether) Write very simple "submission guidelines" (to be linked on "inside" of the portal)
 - [ ] 27/08/18 - (@jellegerbrandy and @felipether) - Write high-level roadmap for "curation protocolisation" (R&D!) & ecosystem growth.
 
 ### 2 - [Online](http://paratii.video/) [presence](http://medium.com/paratii) (lead: @felipether)
 - [x] **11/08/18** - (@felipether) - Uniformise tagline / communication (goal, audience and tech).
-- [ ] **13/08/18** - (@felipether) - Also how is Paratii "constituted", on the website (a dApp VS a protocol VS and OS R&D Lab on monetisation).
-- [ ] 27/08/18 - (@felipether) - Publish "[The end of Paratii as we know it](https://medium.com/@felipegachopereira/the-end-of-paratii-as-we-know-it-238f70bb909)" on Medium.
-- [ ] 28/08/18 - (@felipether) - Publish "[Killing a token: self-destruct & launch](https://medium.com/p/2235d5658490/edit)" on Medium.
+- [x] **13/08/18** - (@felipether) - Also how is Paratii "constituted", on the website (a dApp VS a protocol VS and OS R&D Lab on monetisation).
+- [ ] 27/08/18 - (@felipether) - Publish "[The end of a cycle for Paratii](https://medium.com/@felipegachopereira/the-end-of-paratii-as-we-know-it-238f70bb909)" on Medium.
+- [ ] 28/08/18 - (@felipether) - Publish "[How (and why) to kill a token](https://medium.com/p/2235d5658490/edit)" on Medium.
 - [ ] 01/09/18 - (@felipether) - Publish "Elephants in the crypto-room" on Medium.
 
 ### 3 - [Portal](https://github.com/Paratii-Video/paratii-portal) (leads: @lupape, @pedrocasa, @jrgarou)
@@ -30,7 +30,6 @@ _This is a countdown (based on the items listed below). Last update: Fri 24/AUG 
 - [ ] **10/08/18** - (@ya7ya) Hack-upload these.
 - [x] **10/08/18** - (@pedrocasa & @jrgarou) Implement header alpha-warning banner @pedrocasa designed.
 - [ ] **10/08/18** - (@pedrocasa leads, shares design, @jrgarou implements) Implement changes on login flow (add spinner, copy we wrote), change copy of "signup/login" button to "Contribute".
-- [ ] 13/08/18 - (@jellegerbrandy) - Cleanup [issues](https://github.com/Paratii-Video/paratii-portal) (get to <20).
 - [ ] **13/08/18** - (@pedrocasa, @jrgarou) - Implement author/theme "special search result page" that @pedrocasa designed (our half-baked "profile"/channel, while we have none). 
 - [x] **14/08/18** - (@jrgarou, @pedrocasa) - Implement wallet/side-menu changes: emojis, words above boxes (instead of "Available PTI" and "Staked PTI", "Balance" and "Invested"), "My Videos" becomes "Submit & Edit"; stop displaying "PTI" alongside the avatar on top right when logged in; centralise suboptions on mobile.
 - [x] **15/08/18** - (@pedrocasa, @jrgarou) Implement layout of 5 categories; and the top-of-the-page section for new homepage. [Issue here](https://github.com/Paratii-Video/paratii-portal/issues/796).
@@ -43,7 +42,6 @@ _This is a countdown (based on the items listed below). Last update: Fri 24/AUG 
 - [ ] 21/08/18 - (@jrgarou, @pedrocasa) - Implement changes on "Profile": remove "change avatar" option; current balance is fetching only non-staked tokens, either correct it or correct text to "Available balance".
 - [ ] 26/08/18 - (@pedrocasa links assets, @geckoslair implements?) - Implement view counter on /play pages.
 - [ ] 28/08/18 - (@pedrocasa links assets, @geckoslair/@jrgarou implements?) - Implement flags on /play pages.
-- [ ] 28/08/18 - (@pedrocasa and @felipether) - Review all TCR copy.
 - [ ] 30/08/18 - (@pedrocasa links assets, @jrgarou implements) - Implement raw (just items, no status, timings, colours, etc) video curatorship list as the page that comes up when one clicks on the sidemenu's "curation" option.
 - [ ] 05/08/18 - (@jrgarou implements) - Read & display info for each video properly with ParatiiJS (time, status, etc), develop list to completion.
 - [ ] 07/08/18 - (@jrgarou) - Ensure "vote on video" page is functioning!
