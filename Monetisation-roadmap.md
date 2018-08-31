@@ -1,8 +1,50 @@
-# 💰 Monetisation experiments for Paratii to undertake
+### 💰 Documenting monetisation experiments Paratii will undertake
+
+## 🎰 1 - Compounded subscriptions
+**Status**
+- Research.
+
+**Motivation** 
+- Tries to leverage existing contracts in the ETH ecosystem, and avoid complicated integrations.
+
+**Description**:
+- In the Lab web app, there's a "Subscribe" button.
+- When I click it, I see a modal telling me: 
+
+| Current subscribers: 8  | Next cut: 20 |
+| ------------- | ------------- |
+| At every new milestone, 50% of the amount sent by subscribers is randomly assigned to one of the subscribers in the last batch. | The amount of "tickets" one gets is proportional to the amount paid for the subscription / the total amount paid by all subscribers in the batch.  |
+| Desciber: Subscribers get an email twice a month w/ "the best 7" (TBD) videos in the site.  |
+| Choose subscription price  |
+| Send with Metamask  |
+
+- Prompt Metamask, send tx.
+- Address join contract that tracks subscribers, we log his email.
+- Send him the email through mailchimp every month, let the contract do its lottery magic.
+- Keep one tab on the site to track stats, like:
+
+| Bacth | Cut | Date Accomp. | Value subscribed | Distributed value |
+| ------------- | ------------- |------------- |------------- |------------- |
+| 1st batch | 10 subscribers | XX/XX/XXXX | Total value: 1 ETH | Distributed value: 0.5 ETH |
+| 2nd batch | 20 subscribers | XX/XX/XXXX | Total value: 1.4 ETH | Distributed value: 0.7 ETH |
+| 3rd batch | 40 subscribers | XX/XX/XXXX | Total value: 4.2 ETH | Distributed value: 2.1 ETH |
+| 4th batch | 80 subscribers | XX/XX/XXXX | Total value: 12 ETH | Distributed value: 6 ETH |
+| 5th batch | 200 subscribers | XX/XX/XXXX | Total value: 21 ETH | Distributed value: 10.5 ETH |
+| 6th batch | 400 subscribers | XX/XX/XXXX | Total value: 48 ETH | Distributed value: 24 ETH |
+| 7th batch | 800 subscribers | XX/XX/XXXX | Total value: 102 ETH | Distributed value: 51 ETH |
+| 8th batch | 1500 subscribers | XX/XX/XXXX | Total value: 208 ETH | Distributed value: 104 ETH |
+| 9th batch | 3000 subscribers | ? | Total value (so far): 690 ETH | Distributed value: ? |
+
+
+**Potential Problems:**
+- No one plays (not enough money in pool; not many people understand, does not pick up and dies) -> but we could kickstart it, and play wise on the numbers for the initial cuts.
+- Somebody hacks it ("quadratic voting"-like scheme seems strong agains sybils, though?).
+- We should probably add a minimum subscription price (like 0.1eth).
+- And a rule like "if we fall to a previous batch, we'll have to cross to the one that was the next one to get "prizes" again.
 
 ## 🎁 1 - Engagement games (a.k.a. Video Hunting)
 **Status**
-- Under strong consideration for a test in August 2018 with Around the Block.
+- Under consideration for a test with Around the Block.
 
 **Motivation** 
 - Tries to combine "engagement w/ content" and **practicality**, once value transfer happens separately from the application, purely on chain. FOMO3d and cryptokitty as inspirations; could even run on YT vids. In the Portal dApp, we can activate an option on upload ("Engagement Games", instead of "Free"), and ask the guy to describe it on "description". Simple.
