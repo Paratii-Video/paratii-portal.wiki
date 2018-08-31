@@ -12,7 +12,7 @@ _The main style book of the Paratii portal. It contains the colors, typefaces, c
 https://xd.adobe.com/spec/c5439492-f16e-445d-ae25-9f202718f5b6
 
 
-### loggin
+### Login
 
 _Process that is going to secure the users' account and teach them how to back up it using different devices_
   
