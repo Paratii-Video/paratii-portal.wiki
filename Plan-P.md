@@ -1,5 +1,5 @@
-## 🕒 30/36
-_This is a countdown (based on the items listed below). Last update: Mon 03/SEP 3PM BRT. [Public announcement](https://medium.com/paratii/the-end-of-a-cycle-for-paratii-238f70bb909) made on: **30/AGO**._
+## 🕒 33/36
+_This is a countdown (based on the items listed below). Last update: Fri 14/SEP 2AM BRT. [Public announcement](https://medium.com/paratii/the-end-of-a-cycle-for-paratii-238f70bb909) made on: **30/AGO**._
 
 💭 In summary: pivoting our **Portal dApp** from a generic _Youtube-y_ platform to a crypto-focused _Netflix-y_ _er_ one; announcing its **launch** on the **31/AGO**; launching the **Around The Block** series in it; experimenting a first **monetisation model** on it (leaving a door open for financial uphealing); making sure our **documentation** is shiny; products are **working fine**; and **halt existence** as a venture-backed team.
 
@@ -9,19 +9,19 @@ _This is a countdown (based on the items listed below). Last update: Mon 03/SEP 
 
 📅 Plan is divided in 3 phases. Deadlines for completion precede each item. Most important ones highlighted. Assignees are tagged. Please remove yourself if you feel like:
 - [x] 30/08/18 - **Phase 1:** 💥Self-destruction _(the setup)_.
-- [ ] 03/09/18 - **Phase 2:** ⚡Light beam _(launch web-app + Around the Block ep. 1)_.
-- [ ] 20/09/18 - **Phase 3:** 🌾Plowing tomorrow _(finish launch Around the Block + 1 monetisation ft.)_.
+- [ ] 13/09/18 - **Phase 2:** ⚡Light beam _(launch web-app + Around the Block ep. 1)_.
+- [ ] 30/09/18 - **Phase 3:** 🌾Plowing tomorrow _(finish launch Around the Block + 1 monetisation ft.)_.
 
 ### 1 - ✅ [Wiki](https://github.com/Paratii-Video/wiki/wiki) (leads: @jellegerbrandy and @felipether) ✅
 - [x] 12/08/18 - (@jellegerbrandy and @felipether) - Erase files out of place and/or that won't be used/put forth.
 - [x] 14/08/18 - (@jellegerbrandy and @felipether) - Write a decent, concise, not nihilist reviewed intro.
 - [x] 31/08/18 - (@felipether) Write very simple "terms of service" (to be linked on "inside" of the portal)
 
-### 2 - [Online](http://paratii.video/) [presence](http://medium.com/paratii) (lead: @felipether)
+### 2 - ✅ [Online](http://paratii.video/) [presence](http://medium.com/paratii) (lead: @felipether) ✅
 - [x] 11/08/18 - (@felipether) - Uniformise tagline / communication (goal, audience and tech).
 - [x] 13/08/18 - (@felipether) - Also how is Paratii "constituted", on the website (a dApp VS a protocol VS and OS R&D Lab on monetisation).
 - [x] 30/08/18 - (@felipether) - Publish "[The end of a cycle for Paratii](https://medium.com/@felipegachopereira/the-end-of-paratii-as-we-know-it-238f70bb909)" on Medium.
-- [ ] 04/09/18 - (@felipether) - Publish "[How (and why) to kill a token](https://medium.com/p/2235d5658490/edit)" on Medium.
+- [x] 04/09/18 - (@felipether) - Publish "[How (and why) to kill a token](https://medium.com/p/2235d5658490/edit)" on Medium.
 
 ### 3 - [Portal](https://github.com/Paratii-Video/paratii-portal) (leads: @lupape, @pedrocasa, @jrgarou)
 - [x] 9/08/18 - (@felipether) List at least 12 videos in each category for portal homepage -> [list here](https://github.com/Paratii-Video/paratii-portal/issues/799).
@@ -32,8 +32,7 @@ _This is a countdown (based on the items listed below). Last update: Mon 03/SEP 
 - [x] 15/08/18 - (@felipether & @jellegerbrandy) - Write high-level [roadmap for monetisation](https://github.com/Paratii-Video/devops/wiki/Monetisation-Roadmap) experimentation & features (non-dated) for portal dApp -> [HERE](https://github.com/Paratii-Video/devops/wiki/Monetisation-Roadmap)
 - [x] 29/08/18 - (@lupape, @jrgarou) Link our [terms of service](https://github.com/Paratii-Video/paratii-portal/issues/493#issuecomment-392543854) somewhere!.
 - [x] 30/08/18 - (@felipe) Implement changes on login flow, change copy of "signup/login" button to "Contribute".
-- [ ] **30/08/18** - 🚨 **(@felipe and @paulo) Hack-upload videos in the list (min. 4 per category)**.
-- [ ] **02/09/18** - (@felipe) - Make a nice section/paragraph on the Portal ReadMe on "how to become a contributor to the Portal", using some of these GIFs.
+- [ ] **30/08/18** - 🚨 **(@felipe and @paulo) Hack-upload videos in the list (min. 4 per category), link in homepage**.
 ----------------------
 - [x] 21/08/18 - (@jrgarou, @pedrocasa) - Implement changes on "Profile": remove "change avatar" option; current balance is fetching only non-staked tokens, either correct it or correct text to "Available balance".
 
@@ -58,14 +57,14 @@ _This is a countdown (based on the items listed below). Last update: Mon 03/SEP 
 - [x] 17/08/18 - (@felipether) Make sure press release is OK and ready (ENGLISH).
 - [x] 27/08/18 - Pre-release (reception @ BossaNova) date: MONDAY, 27/08/18
 - [ ] **03/09/18** - (@felipether, @lupape) - Get to foreign media w/ English press release.
-- [ ] **03/09/18** - **Release date ep.1: 02 SEP 2018.**
-- [ ] **04/09/18 - (@lupape, @pedrocasa) Send T shirts for chosen ones :)
+- [ ] **03/09/18** - **Release date ep.1: 12 SEP 2018.**
+- [x] **04/09/18 - (@lupape, @pedrocasa) Send T shirts for chosen ones :)
 
 ------------------------
 
 ## ⛅After the storm
+- [ ] **16/09/18** - (@felipe) - Make a nice section/paragraph on the Portal ReadMe on "how to become a contributor to the Portal", using some of these GIFs.
 - [ ] 04/09/18 - (@felipether) Write very simple "submission guidelines" (to be linked on "inside" of the portal)
-- [ ] **05/08/18** - (@felipether) - Document the on-boarding process & uploading video with GIFs.
 - [ ] 06/09/18 - (@jellegerbrandy) - Write loose roadmap (non-dated) of improvements to ParatiiJS, on its ReadMe or in our main wiki/wiki.
 - [ ] 06/09/18 - (@felipether) - Refine and document on Github bounties for "ideas for hacks" section.
 
